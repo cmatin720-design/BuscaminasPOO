@@ -186,7 +186,7 @@ El proyecto utiliza Git y GitHub para almacenar el código fuente y gestionar lo
 
 Repositorio GitHub:
 
-[PEGAR AQUÍ EL ENLACE DEL REPOSITORIO]
+https://github.com/cmatin720-design/BuscaminasPOO
 
 ## 15. Conclusión
 
